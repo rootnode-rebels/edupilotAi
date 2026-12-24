@@ -73,7 +73,7 @@ Students often struggle to understand complex topics in PDFs, textbooks, and not
 
 | Layer | Technologies Used | Description |
 | :--- | :--- | :--- |
-| **FRONTEND** | Next.js (App Router), React, TypeScript, Tailwind CSS | Responsive and interactive web application |
+| **FRONTEND** | Next.js (App Router), React, TypeScript, Tailwind CSS | Responsive annd interactive web application |
 | **AUTHENTICATION** | Firebase Authentication | Role-based user authentication (Teacher & Student) |
 | **DATABASE** | Cloud Firestore | Manages course materials, user profiles, and learning progress |
 | **FILE STORAGE** | Supabase Storage | Secure storage for course materials and educational PDFs |
